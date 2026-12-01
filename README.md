@@ -1,6 +1,6 @@
 # TNDP tools
 
-A small `uv` project for preparing transit-network inputs and, later, solving the line-design and scheduling problems. It is organized around scripts; there is no installable application package or runtime dependency set.
+A small project for preparing transit-network inputs and solving line-design and scheduling problems. Python data preparation lives under `scripts/`; C++ optimization code lives under `src/`.
 
 ## Layout
 
@@ -10,10 +10,11 @@ data/
   processed/<feed>/          Stops, matrices, and other derived inputs
 scripts/
   data_processing/           Feed conversion and matrix preparation
-  algorithms/                TNDP line-design and scheduling algorithms
+src/
+  algorithms/                C++ TNDP model and optimization algorithms
 ```
 
-Keep raw inputs unchanged. Data-processing scripts read from `data/raw` (or explicit paths) and write derived files to `data/processed`. Problem-solving algorithms belong under `scripts/algorithms` and should consume the processed files.
+Keep raw inputs unchanged. Data-processing scripts read from `data/raw` (or explicit paths) and write derived files to `data/processed`. Optimization code should consume the processed files.
 
 ## Current Irun workflow
 
