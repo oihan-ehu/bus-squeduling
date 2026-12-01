@@ -1,0 +1,12 @@
+[project]
+name = "tndp-tools"
+version = "0.1.0"
+description = "Transit network design data-processing and optimization scripts"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "rasterio>=1.5.2",
+]
+
+[tool.uv]
+package = false

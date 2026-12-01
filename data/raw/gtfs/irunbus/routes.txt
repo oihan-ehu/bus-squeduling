@@ -1,0 +1,6 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color
+1,13,L1,L1 - Zaisa-ospitalea,,3,,FFFFFF,8DC63F
+2,13,L2,L2 - San Juan-ventas-txingudi Mg,,3,,FFFFFF,8DC63F
+3,13,L3,L3 - San Juan-artia,,3,,FFFFFF,8DC63F
+4,13,L4,L4 - San Juan-anzaran-olaberria,,3,,FFFFFF,8DC63F
+50,13,GA,Gautxori,,3,,FFFFFF,8DC63F

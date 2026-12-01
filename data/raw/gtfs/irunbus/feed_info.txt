@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,default_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email
+Ingartek Consulting,https://www.ingartek.com/,es,es,20261102,20270131,20261102013732,sanchez@gmail.com

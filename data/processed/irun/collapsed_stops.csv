@@ -1,0 +1,42 @@
+cluster_id,representative_stop_id,representative_stop_name,latitude,longitude,member_count,max_intra_cluster_distance_m,member_stop_ids,member_stop_names
+IRUN_001,12055,Irun-txingudi Merkatalgunea,43.32039000224077,-1.8363166082308022,1,0.00,12055,Irun-txingudi Merkatalgunea
+IRUN_002,1502,"Irun - Elizatxo Hiribidea, Bentak (arretxe-ugalde Biribilgunea)",43.33100324335291,-1.8141084293897352,1,0.00,1502,"Irun - Elizatxo Hiribidea, Bentak (arretxe-ugalde Biribilgunea)"
+IRUN_003,1506,"Irun - Elizatxo Hiribidea 14, La Salle",43.3352946782752,-1.799086246924387,2,35.04,1506;1568,"Irun - Elizatxo Hiribidea 14, La Salle;Elizatxo, Frente Al Parque Alai Txoko"
+IRUN_004,1510,Irun - Zubiaurre Kalea 5,43.34175943318189,-1.7990451739815885,3,227.63,1510;1548;1549,"Irun - Zubiaurre Kalea 5;Blas De Lezo;Calle Estacion, 7 (irun)"
+IRUN_005,1512,Irun - Larreaundi Biribilgunea,43.33344688980251,-1.7895133607703908,2,135.21,1512;1584,Irun - Larreaundi Biribilgunea;San Jose Obrero
+IRUN_006,1513,"Irun - Colon Ibilbidea 52, Euskotren",43.34080273127272,-1.7962635521968044,2,17.98,1513;1515,"Irun - Colon Ibilbidea 52, Euskotren;Irun - Colon Ibilbidea 43"
+IRUN_007,1514,"Irun - Colon, Luis Mariano",43.34015022745183,-1.7933032782508875,3,169.64,1507;1509;1514,"Irun - Gipuzkoa Hiribidea 6, Luis Mariano;Irun - Zabaltza Plaza 1, Colon-zabaltza;Irun - Colon, Luis Mariano"
+IRUN_008,1518,"Hondarribia - Zubieta Kalea 16, Gibeleta",43.34422617741402,-1.8050172995016573,1,0.00,1518,"Hondarribia - Zubieta Kalea 16, Gibeleta"
+IRUN_009,1519,Irun - Letxunborro Puiana Biribilgunea,43.339826061980624,-1.8113583297874414,3,88.93,1519;1521;1537,"Irun - Letxunborro Puiana Biribilgunea;Irun - Aldabe Mendia Kalea 13;Irun - Pedro Manuel De Arístegui Y Petit Enbajadorea Plaza 9, Embajador Aristegi"
+IRUN_010,1520,"Irun - Jaitzubia Auzoa 154, Bidasoa Ospitalea",43.3416733503616,-1.8149617325071419,3,166.22,1520;1557;1593,"Irun - Jaitzubia Auzoa 154, Bidasoa Ospitalea;Txingudi Ikastola;Bidasoa Hospitalea 2"
+IRUN_011,1525,"Irun - Ventas Auzoa 80a, Txingudi Merkatalgunea",43.322899717388864,-1.835183369847531,2,208.85,1525;1527,"Irun - Ventas Auzoa 80a, Txingudi Merkatalgunea;Irun - Mazuola Kalea 2 Parean, Araso Industrialdeko Sarrera"
+IRUN_012,1528,Irun - Elizatxo Hiribidea 54,43.33148312164569,-1.8100285282255877,1,0.00,1528,Irun - Elizatxo Hiribidea 54
+IRUN_013,1531,"Irun - Andrearriaga Ibilbidea 14, Elatzeta Eskola",43.32850237456963,-1.8195595744886544,2,32.28,1531;1564,"Irun - Andrearriaga Ibilbidea 14, Elatzeta Eskola;Elatzeta"
+IRUN_014,1533,"Irun - Elizatxo Hiribidea  36, Oinaurre",43.33272382505206,-1.8055265908545848,3,228.63,1530;1533;1567,"Irun - Gobaragin Kalea 4, Lavanderas;Irun - Elizatxo Hiribidea  36, Oinaurre;Elizatxo 41"
+IRUN_015,1536,Irun - Euskal Herria Hiribidea 9,43.3341217665324,-1.7937310543746612,1,0.00,1536,Irun - Euskal Herria Hiribidea 9
+IRUN_016,1538,Irun - Urdanibia Plaza,43.33762163978648,-1.7858035573550135,1,0.00,1538,Irun - Urdanibia Plaza
+IRUN_017,1539,Plaza Euskadi (irun),43.34288774296822,-1.7596544765791238,1,0.00,1539,Plaza Euskadi (irun)
+IRUN_018,1540,Behobia,43.3426790153308,-1.7628294109053833,2,112.19,1540;1555,"Behobia;Lastaola Postetxearena, 16 Behobia"
+IRUN_019,1542,Azken Portu,43.34107280788372,-1.7767411216849691,3,181.69,1542;1553;1586,"Azken Portu;Iglesia-dario De Regoyos, 4 (irun);Dario Regoyos 10"
+IRUN_020,1545,"Papgogada, 6 (irun)",43.341666888705014,-1.8091387460656123,2,132.26,1545;1547,"Papgogada, 6 (irun);Frente Calle Anaka, 38 (irun)"
+IRUN_021,1546,Urdanibia-berri,43.33698323849569,-1.816817025409032,1,0.00,1546,Urdanibia-berri
+IRUN_022,1550,"Genaro Etxeandia Plaza, 14 (irun)",43.339217381253576,-1.788535153796628,3,58.89,1517;1550;1592,"Irun - Fermín Calbetón Kalea 3;Genaro Etxeandia Plaza, 14 (irun);Fermín Calbetón-guilló"
+IRUN_023,1552,"Avda Navarra, 18 (irun)",43.33952703706524,-1.7812380295929244,4,242.16,1543;1544;1551;1552,"Dunboa Anbulategia;Avda Navarra, 21 (irun);Avda Navarra, 4 (irun);Avda Navarra, 18 (irun)"
+IRUN_024,1554,"Dario De Regoyos, 19 (irun)",43.341786811009925,-1.7660921911858607,1,0.00,1554,"Dario De Regoyos, 19 (irun)"
+IRUN_025,1556,Dario De Regoyos Cruce Con Jose Mari Franco (irun),43.34139206860257,-1.7712447299892935,4,159.57,1541;1556;1578;1579,J.t Labandibar;Dario De Regoyos Cruce Con Jose Mari Franco (irun);Jose Mª Franco;Portu Plazatxoa
+IRUN_026,1558,"Aduana, 27 (irun)",43.33811254702554,-1.7981794964121633,1,0.00,1558,"Aduana, 27 (irun)"
+IRUN_027,1559,Ferrones,43.33439746092971,-1.8028292887068387,2,191.76,1559;1560,Ferrones;Arturo Campion
+IRUN_028,1561,Bizkaia 10,43.32949017399119,-1.815815381829826,2,121.21,1561;1566,Bizkaia 10;Andrearriaga Kalea 23-elatzeta Eskola
+IRUN_029,1562,"Aranibar, Ventas (irun)",43.32848496709966,-1.8239879738464928,3,249.60,1562;1563;1565,"Aranibar, Ventas (irun);Rotonda En Jaizubia (irun);Aranibar, Ventas (irun) 2"
+IRUN_030,1569,"Irungo Osasun Zentroa, Gipuzkoa Etorbidea",43.33764079473303,-1.7952774392003004,3,185.87,1523;1569;1588,"Irun - Elizatxo Hiribidea 11;Irungo Osasun Zentroa, Gipuzkoa Etorbidea;Gipuzkoa Hiribidea 32"
+IRUN_031,1571,Rotonda Arbes,43.33678271552109,-1.7814286219601396,2,186.75,1571;1572,Rotonda Arbes;Juan Wolmer 5
+IRUN_032,1573,Alzukaitz,43.33627852601852,-1.7780586408912191,1,0.00,1573,Alzukaitz
+IRUN_033,1574,Blaia 22,43.33665263278465,-1.7751521602456581,2,227.84,1574;1580,Blaia 22;Cesar Figuerido 2
+IRUN_034,1575,Hilerria,43.33801136739942,-1.7708688042308125,1,0.00,1575,Hilerria
+IRUN_035,1576,San Martzial Txingudi Udal Kirol Gunea,43.3350426560838,-1.770287230874688,1,0.00,1576,San Martzial Txingudi Udal Kirol Gunea
+IRUN_036,1577,Harrobieta,43.34017521807612,-1.768616863603054,1,0.00,1577,Harrobieta
+IRUN_037,1582,Epa Olaberria 8,43.33128196900334,-1.789149308699359,1,0.00,1582,Epa Olaberria 8
+IRUN_038,1583,"Perujaran Kalea, 3 (irun)",43.32694741843631,-1.7879773424361205,1,0.00,1583,"Perujaran Kalea, 3 (irun)"
+IRUN_039,1585,"Letxunborro, 91",43.330680185079196,-1.821182601116877,1,0.00,1585,"Letxunborro, 91"
+IRUN_040,1587,"Aranzaran Plaza, 1",43.34299058265265,-1.798811167358955,3,190.63,1522;1587;1590,"Irun - Hondarribia Kalea;Aranzaran Plaza, 1;Urruña Plazatxoa"
+IRUN_041,1589,Lope De Irigoyen 31,43.3443371865369,-1.7967118900767902,1,0.00,1589,Lope De Irigoyen 31
